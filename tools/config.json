@@ -1,0 +1,33 @@
+{
+ "n": 5017,
+ "name": "Manga & Manhwa Chronicler",
+ "function": "manga & manhwa chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#8be9fd",
+ "layout": "page",
+ "port": 50170,
+ "defaults": [
+  30.0,
+  7.5,
+  3.0,
+  9.0
+ ],
+ "result": [
+  22.5,
+  2.5,
+  30.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (manga chapters)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M36 18 h52 v84 H36 Z M36 18 q-12 8 0 16 M48 40 h28 M48 56 h28 M48 72 h18\" fill=\"none\" stroke=\"#8be9fd\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"82\" cy=\"34\" r=\"6\" fill=\"#8be9fd\"/></svg>"
+}
